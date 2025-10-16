@@ -37,16 +37,24 @@ services, assert responses, and extract data from HTML/XML/JSON responses.
 ## Installation
 
 - [Download and extract the archive of the latest version](https://github.com/blackfireio/lando-plugin/releases);
-- Move the extracted `blackfire` folder to the Lando plugins folder:
+- Move the extracted folder to the Lando plugins folder, renaming to `blackfire`. For example, for the 1.0.4 plugin:
 
 ```bash
-mv blackfire ~/.lando/plugins/
+unzip lando-plugin-1.0.4.zip
+mv lando-plugin-1.0.4 ~/.lando/plugins/blackfire
 ```
 
 > If the `plugins` directory doesn't exist, create it:
 > ```bash
 > mkdir -p ~/.lando/plugins
 > ```
+
+- Install node dependencies:
+
+```bash
+cd ~/.lando/plugins/blackfire
+npm install
+```
 
 ## Configuration
 
